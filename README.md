@@ -1,4 +1,5 @@
-Undergraduated Student in Computer Science at DMI- Università degli Studi di Catania | 3nd year
+Undergraduated Student in Computer Science at DMI- Università degli Studi di Catania
+Undergraduated Student in Computer Science, Artificial Intelligence & Machine Learning
 
 
 
