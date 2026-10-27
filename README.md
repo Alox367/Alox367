@@ -1,5 +1,5 @@
-Undergraduated Student in Computer Science at DMI- Università degli Studi di Catania
-Undergraduated Student in Computer Science, Artificial Intelligence & Machine Learning
+Undergraduated Student in Computer Science @ DMI- Università degli Studi di Catania
+Undergraduated Student in Computer Science, Artificial Intelligence & Machine Learning | LM-18 
 
 
 
