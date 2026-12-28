@@ -1,4 +1,4 @@
-Undergraduated Student in Computer Science @ DMI- Università degli Studi di Catania
+Graduated Student in Computer Science @ DMI- Università degli Studi di Catania (110/110 cum laude - 18/12/2026)
 Undergraduated Student in Computer Science, Artificial Intelligence & Machine Learning | LM-18 
 
 
