@@ -14,7 +14,7 @@ and a real eagerness to learn on the job.
 I built a deterministic multi-agent framework in Python that analyses
 civil-procedure documents entirely on local hardware: five specialised
 agents coordinated by my own orchestrator, running open-weight language
-models locally with llama.cpp (8-bit GGUF) on an NVIDIA RTX A6000.
+models (such as Qwen, Mistral, Gemma, Muse Glimmer, GLM, Nemotron) locally with llama.cpp (8-bit GGUF) on an NVIDIA RTX A6000.
 No cloud APIs, no RAG, no fine-tuning — privacy by design, since the
 documents never leave the machine.
 
