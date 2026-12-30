@@ -36,9 +36,9 @@ coursework under evaluation.
 - [Database-Project-Unict](https://github.com/Alox367/Database-Project-Unict) — relational database design and SQL implementation for a specialised fitness centre (UniCT Databases course)
 - [Solary-Srl](https://github.com/Alox367/Solary-Srl) — university startup project: business plan, pitch and financial model for an autonomous solar-panel cleaning robot; I was CEO & Head of Strategy in a team of five
 
-## Currently studying
+## Currently studying (LM-18 AI & ML Unict DMI)
 
 Machine Learning · Deep Learning · Artificial Swarm Intelligence ·
-Algorithms and Complexity
+Algorithms and Complexity 
 
 📍 Catania, Italy
